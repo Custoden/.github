@@ -28,6 +28,7 @@ Standalone security audits: security assessments, application penetration testin
 * [MCP server](https://github.com/Custoden/mcp): lets AI coding agents check packages before they install them.
 * [CLI](https://github.com/Custoden/cli): `npx custoden` checks packages before you install them and scans local projects.
 * [Repository scanner](https://custoden.com/scan): scans a public GitHub repository's dependencies, workflows and CI files in the browser.
+* [Threat intelligence](https://github.com/Custoden/intel): supply chain and CI/CD attack campaigns and techniques as open data, with indicators and the research they come from.
 
 ### Contact
 
