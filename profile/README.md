@@ -23,7 +23,7 @@ Standalone security audits: security assessments, application penetration testin
 
 ### Free tools
 
-* [Custoden API](https://github.com/Custoden/docs): free, keyless API for checking npm and PyPI packages and GitHub Actions workflows.
+* [Custoden API](https://github.com/Custoden/docs): free, keyless API for checking npm and PyPI packages, lockfiles, GitHub Actions workflows and repositories.
 * [GitHub Action](https://github.com/Custoden/action): checks changed dependencies, workflows and CI files in pull requests.
 * [MCP server](https://github.com/Custoden/mcp): lets AI coding agents check packages before they install them.
 * [CLI](https://github.com/Custoden/cli): `npx custoden` checks packages before you install them and scans local projects.
